@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jobim Digital — Agência de publicidade em Santa Maria</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Inter:wght@400;600;700;800&family=Mada:wght@800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -53,16 +53,17 @@
     <p class="intro">Estratégia, conteúdo e design para marcas que querem crescer.</p>
     <div class="cards">
       <article class="servico">
-        <img src="assets/trafego.jpg" alt="Tráfego Pago">
-        <div>
+        <div class="servico-resumo">
+          <p class="rotulo">ESTRATÉGIA DE ANÚNCIOS</p>
           <h3>Tráfego Pago</h3>
           <p>Google Ads e Meta Ads. Estratégia de investimento para atrair clientes qualificados.</p>
+        </div>
+        <div class="servico-detalhes">
           <ul><li>Anúncios no Google</li><li>Anúncios no Instagram e Facebook</li><li>Acompanhamento dos resultados</li></ul>
           <a href="#contato">Quero saber mais</a>
         </div>
       </article>
       <article class="servico">
-        <img src="assets/audiovisual.jpg" alt="Audiovisual">
         <div>
           <h3>Audiovisual</h3>
           <p>Conteúdo para as redes da sua marca com estratégia e qualidade técnica.</p>
@@ -71,7 +72,6 @@
         </div>
       </article>
       <article class="servico">
-        <img src="assets/social.jpg" alt="Social Media">
         <div>
           <h3>Social Media</h3>
           <p>Gestão de redes sociais estratégica, muito além de posts.</p>
@@ -80,7 +80,6 @@
         </div>
       </article>
       <article class="servico">
-        <img src="assets/identidade.jpg" alt="Identidade visual ou rebranding">
         <div>
           <h3>Identidade visual ou rebranding</h3>
           <p>A essência da sua marca traduzida em design.</p>
@@ -110,15 +109,15 @@
       <div class="faq-lista">
         <details>
           <summary>Como começa um projeto?</summary>
-          <p>Começamos com uma conversa para entender sua marca e seus objetivos. Resposta ilustrativa, sujeita à validação da equipe.</p>
+          <p>Começamos com uma conversa para entender os objetivos da marca. Em seguida, alinhamos o escopo, o planejamento e os próximos passos.</p>
         </details>
         <details>
           <summary>Posso contratar mais de um serviço?</summary>
-          <p>Os serviços podem ser combinados conforme a necessidade do projeto. Esta informação é um placeholder para o protótipo.</p>
+          <p>Sim. Os serviços podem ser combinados de acordo com as necessidades e prioridades do negócio.</p>
         </details>
         <details>
           <summary>Como acompanho os resultados?</summary>
-          <p>O formato e a frequência do acompanhamento são alinhados no planejamento. Detalhes a confirmar com a equipe.</p>
+          <p>O acompanhamento é definido no planejamento, com entregas e indicadores alinhados ao serviço contratado.</p>
         </details>
       </div>
     </div>
@@ -127,7 +126,7 @@
   <section class="portfolio wrap" id="portfolio">
     <div class="cabecalho">
       <div>
-        <p class="rotulo">03 / PORTFÓLIO E PARCEIROS</p>
+        <p class="rotulo">03 / PORTFÓLIO</p>
         <h2>Projetos em destaque</h2>
       </div>
       <p>Projetos conceituais que mostram como estratégia e criação ganham forma.</p>
@@ -136,16 +135,20 @@
       <article>
         <img src="assets/casa-ipe.jpg" alt="Projeto Casa Ipê">
         <p class="rotulo">IDENTIDADE VISUAL</p><h3>Casa Ipê</h3>
+        <p class="projeto-descricao">Objetivo: traduzir a proposta da marca em uma identidade visual acolhedora e reconhecível.</p>
       </article>
       <article>
         <img src="assets/pulso.jpg" alt="Projeto Pulso em Movimento">
         <p class="rotulo">AUDIOVISUAL</p><h3>Pulso em Movimento</h3>
+        <p class="projeto-descricao">Objetivo: comunicar energia e movimento em conteúdos audiovisuais para redes sociais.</p>
       </article>
       <article>
         <img src="assets/horizonte.jpg" alt="Projeto Horizonte Local">
         <p class="rotulo">CAMPANHA DIGITAL</p><h3>Horizonte Local</h3>
+        <p class="projeto-descricao">Objetivo: apresentar iniciativas e serviços da região em uma campanha digital clara.</p>
       </article>
     </div>
+    <!-- Parceiros ilustrativos ocultos até a confirmação dos parceiros reais.
     <p class="parceiros-titulo">PARCEIROS ILUSTRATIVOS</p>
     <ul class="parceiros">
       <li><i>◎</i>Órbita</li>
@@ -153,6 +156,7 @@
       <li><i>◈</i>FAROL</li>
       <li><i>△</i>Vértice</li>
     </ul>
+    -->
   </section>
 
   <section class="contato wrap" id="contato">
@@ -161,6 +165,12 @@
       <h2>Vamos conversar?</h2>
       <p class="intro">Conte sobre seu projeto. A gente conversa sobre os próximos passos.</p>
       <a class="btn btn-laranja" href="https://wa.me/5555997273848" target="_blank" rel="noopener"><svg class="ic"><use href="#balao"/></svg> Chamar no WhatsApp</a>
+      <ul class="dados">
+        <li><svg class="ic"><use href="#email"/></svg><strong>E-mail:</strong> <a href="mailto:contato@jobimdigital.com">contato@jobimdigital.com</a></li>
+        <li><svg class="ic"><use href="#insta"/></svg><strong>Instagram:</strong> <a href="https://instagram.com/jobimdigital" target="_blank" rel="noopener">@jobimdigital</a></li>
+        <li><svg class="ic"><use href="#link"/></svg><strong>Linktree:</strong> <a href="https://linktr.ee/jobimdigital" target="_blank" rel="noopener">linktr.ee/jobimdigital</a></li>
+        <li><svg class="ic"><use href="#pin"/></svg><strong>Endereço:</strong> <a href="https://maps.google.com/?q=Santa+Maria,+RS" target="_blank" rel="noopener">Santa Maria, RS</a></li>
+      </ul>
     </div>
     <div class="mapa">
       <svg class="ruas" viewBox="0 0 632 386" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
@@ -201,15 +211,26 @@
   <div class="rodape-base">
     <span>© 2026 Jobim Digital</span>
     <span>CNPJ: 69.156.219/0001-80</span>
+    <span>Desenvolvido por CompAct Jr.</span>
   </div>
 </footer>
 
-<a class="whatsapp-flutuante" href="https://wa.me/55997273848?text=Oi%21%20Conheci%20a%20Jobim%20Digital%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener" aria-label="Conversar com a Jobim Digital pelo WhatsApp">
+<a class="whatsapp-flutuante" href="https://wa.me/5555997273848?text=Oi%21%20Conheci%20a%20Jobim%20Digital%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener" aria-label="Conversar com a Jobim Digital pelo WhatsApp">
   <svg class="ic" aria-hidden="true"><use href="#balao"/></svg>
-  <span>Vamos conversar?</span>
 </a>
 
 <script>
+  // placeholder enquanto a imagem não existe em assets/
+  document.querySelectorAll('img').forEach(img => {
+    const usarPlaceholder = () => {
+      const nome = img.getAttribute('src');
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420"><rect width="100%" height="100%" fill="#e8f7fd"/><text x="50%" y="50%" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#075985">${nome}</text></svg>`;
+      img.src = 'data:image/svg+xml,' + encodeURIComponent(svg);
+    };
+    if (img.complete && !img.naturalWidth) usarPlaceholder();
+    else img.addEventListener('error', usarPlaceholder, { once: true });
+  });
+
   const topo = document.querySelector('.topo');
   const botao = document.querySelector('.menu-btn');
   const atualizarCabecalho = () => topo.classList.toggle('rolado', window.scrollY > 0);
@@ -223,7 +244,7 @@
   topo.querySelectorAll('nav a, .btn').forEach(a => a.addEventListener('click', () => alternar(false)));
 
   const elementosRevelar = document.querySelectorAll(
-    '.hero > div, .hero .foto, .servicos > .rotulo, .servicos > h2, .servicos > .intro, .servico, .processo-cabecalho, .etapas li, .faq > .rotulo, .faq > h3, .faq details, .portfolio .cabecalho, .projetos article, .parceiros-titulo, .parceiros li, .contato > div, .rodape-conteudo > *, .rodape-base'
+    '.hero > div, .hero .foto, .servicos > .rotulo, .servicos > h2, .servicos > .intro, .servico, .processo-cabecalho, .etapas li, .faq > .rotulo, .faq > h3, .faq details, .portfolio .cabecalho, .projetos article, .contato > div, .rodape-conteudo > *, .rodape-base'
   );
   if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     elementosRevelar.forEach(elemento => elemento.classList.add('revelar'));
