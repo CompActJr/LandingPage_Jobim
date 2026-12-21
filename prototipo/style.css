@@ -32,7 +32,7 @@ svg.ic, svg.icone { width: 18px; height: 18px; flex: none; fill: none; stroke: c
 .topo.rolado::before { inset: 0 24px; border: 1px solid rgb(255 255 255 / 14%); border-radius: 16px; background: var(--texto); box-shadow: 0 8px 24px rgb(20 20 20 / 16%); }
 .logo { display: flex; align-items: center; font-size: 22px; font-weight: 800; letter-spacing: -.02em; }
 .logo span { margin-left: .3em; font-weight: 600; }
-.logo span { color: var(--azul-escuro); }
+.logo span { color: var(--azul); }
 .logo i { display: grid; place-items: center; width: 32px; height: 32px; margin-right: 10px; border-radius: 8px; background: var(--laranja); color: var(--texto); font-style: normal; }
 .topo nav { display: flex; gap: 34px; font-size: 14px; font-weight: 600; }
 .topo nav a:hover { color: var(--laranja-escuro); }
