@@ -101,9 +101,7 @@ h1 em { color: var(--laranja); font-style: normal; }
 .servico ul { padding-left: 18px; list-style: disc; }
 .servico li::marker { color: currentColor; }
 .servico a { display: inline-flex; align-items: center; gap: 7px; margin-top: auto; padding-bottom: 4px; border-bottom: 1px solid currentColor; color: inherit; font-size: 14px; font-weight: 600; transition: color .2s ease, border-color .2s ease; }
-.servico a::after { content: "→"; color: currentColor; transition: transform .2s ease; }
 .servico a:hover, .servico a:focus-visible { border-color: currentColor; color: inherit; opacity: .72; }
-.servico a:hover::after, .servico a:focus-visible::after { transform: translateX(3px); }
 
 .processo, .faq { margin-top: 60px; padding-top: 32px; border-top: 1px solid var(--borda); }
 .processo-cabecalho { max-width: 680px; }
@@ -143,16 +141,10 @@ h1 em { color: var(--laranja); font-style: normal; }
 .contato .btn-laranja:hover { background: #fff; color: var(--texto); }
 .contato > div:first-child { display: flex; min-width: 0; flex-direction: column; align-items: flex-start; gap: 16px; }
 .contato h2 { margin: 0; }
-.dados { display: grid; gap: 11px; font-size: 15px; }
-.dados li { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; }
-.dados .ic { color: var(--texto); }
-.dados a { border-bottom: 1px solid transparent; color: var(--texto); text-decoration: none; transition: border-color .2s ease, color .2s ease; }
-.dados a:hover, .dados a:focus-visible { border-color: var(--texto); color: var(--texto); }
 .mapa { position: relative; aspect-ratio: 632 / 386; overflow: hidden; border-radius: 13px; background: #fff; }
 .ruas { width: 100%; height: 100%; fill: none; }
 .rua { stroke: #e3e3e3; stroke-width: 7; }
 .avenida { stroke: var(--azul); stroke-width: 12; }
-.marcador { position: absolute; top: 50%; left: 50%; display: grid; place-items: center; width: 44px; height: 44px; translate: -50% -50%; border-radius: 50%; background: var(--texto); color: #fff; }
 .mapa p { position: absolute; left: 12px; bottom: 12px; padding: 9px 12px; border-radius: 6px; background: #fff; font-size: 13px; font-weight: 600; }
 .mapa small { display: block; color: var(--cinza); font-size: 10px; font-weight: 400; }
 
@@ -253,5 +245,5 @@ footer.rodape { display: block; padding-block: 42px 18px; background: var(--text
   .animacoes-ativas .revelar { opacity: 1; transform: none; transition: none; }
   .topo, .topo::before { transition: none; }
   .whatsapp-flutuante { transition: none; }
-  .servico::after, .servico a, .servico a::after, .projetos article::after, .dados a { transition: none; }
+  .servico::after, .servico a, .projetos article::after { transition: none; }
 }
