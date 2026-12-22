@@ -3,17 +3,17 @@
   --cinza: #52524f;
   --borda: #e8e7e3;
   --fundo: #f6f6f3;
-  --azul: #0FAFF7;
+  --azul: #10AEF7;
   --azul-escuro: #075985;
   --azul-claro: #e8f7fd;
-  --laranja: #F98B27;
-  --laranja-escuro: #c7660b;
+  --laranja: #F98B25;
+  --laranja-escuro: #F98B25;
   --laranja-claro: #fff2e5;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
-body { font-family: Poppins, system-ui, sans-serif; font-size: 16px; line-height: 1.6; color: var(--texto); background: #fafaf8; }
+body { font-family: Poppins, system-ui, sans-serif; font-size: 16px; line-height: 1.6; color: var(--texto); background: #fff; }
 img { display: block; max-width: 100%; }
 a { color: inherit; text-decoration: none; }
 ul { list-style: none; }
@@ -246,4 +246,69 @@ footer.rodape { display: block; padding-block: 42px 18px; background: var(--text
   .topo, .topo::before { transition: none; }
   .whatsapp-flutuante { transition: none; }
   .servico::after, .servico a, .projetos article::after { transition: none; }
+}
+
+/* ===== visual v6 ===== */
+.painel { --m: clamp(8px, 3.6vw, 52px); margin: 0 var(--m) 30px; padding-inline: max(24px, calc((100vw - 1200px) / 2 - var(--m))); border-radius: 26px; }
+.cinza, .servicos.painel, .portfolio.painel { background: #f5f5f4; }
+.topo:not(.rolado)::before { inset: 8px clamp(8px, 3.6vw, 52px); border: 1px solid #e7ecee; border-radius: 20px; box-shadow: 0 8px 24px rgb(24 56 74 / 10%); }
+.topo { padding-block: 26px; }
+
+.marcador-secao.laranja { --c: var(--laranja); }
+.marcador-secao.azul { --c: var(--azul); }
+.marcador-secao.preto { --c: var(--texto); }
+.painel .marcador-secao.rotulo, .hero .marcador-secao.rotulo { color: var(--c); }
+.marcador-secao.rotulo::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 10px; border-radius: 50%; background: var(--c); }
+.marcador-secao.rotulo::after { content: ""; display: inline-block; width: 36px; height: 2px; margin-left: 12px; vertical-align: middle; background: var(--c); }
+
+.btn-laranja, .contato .btn-laranja { background: var(--texto); color: #fff; }
+.btn-laranja:hover { background: #3a3a3a; }
+
+.servico, .etapas li, .faq details, .projetos article, .mapa { box-shadow: 0 8px 24px rgb(24 56 74 / 10%); }
+.servico:first-child { border: 0; background: linear-gradient(135deg, #F98B25, #FFC68C); }
+.servico:nth-child(2) { border: 0; background: linear-gradient(135deg, #10AEF7, #9ADEFF); }
+.servico:nth-child(3) { border: 0; background: linear-gradient(135deg, #141414, #55555A); }
+.servico:nth-child(4) { background: #fff; }
+.servico:nth-child(odd) li::marker { color: var(--azul); }
+.servico:nth-child(even) li::marker { color: var(--laranja); }
+
+.como { padding-block: 24px 48px; }
+.como .processo { margin-top: 0; padding-top: 0; border-top: 0; }
+.etapas { gap: 30px; }
+.etapas li { padding: 24px 24px 26px; border: 1px solid #dde7e9; border-top: 7px solid var(--azul); border-radius: 18px; background: #fff; }
+.etapas li:nth-child(even) { border-top-color: var(--laranja); }
+.etapa-numero { color: var(--azul); }
+li:nth-child(even) .etapa-numero { color: var(--laranja); }
+
+.faq details { padding: 0; overflow: hidden; }
+.faq summary { padding: 16px 24px; }
+.faq details p { margin: 0; padding: 18px 24px; background: #f8f8f6; }
+
+.cabecalho .intro { margin-top: 4px; }
+.projetos { gap: 28px; }
+.projetos article { padding: 18px 18px 30px; border-radius: 18px; background: #FFC38C; }
+.projetos article:nth-child(2) { background: #93DAFB; }
+.projetos article:nth-child(3) { background: var(--texto); color: #fff; }
+.projetos article::after { left: 18px; bottom: 12px; }
+.projetos .rotulo { color: var(--texto); font-size: 11px; letter-spacing: 1.5px; }
+.projetos article:nth-child(3) .rotulo, .projetos article:nth-child(3):hover h3 { color: var(--laranja); }
+.projetos article:hover h3 { color: inherit; text-decoration: underline; text-decoration-color: var(--laranja); }
+.projeto-descricao { color: #333; }
+.projetos article:nth-child(3) .projeto-descricao { color: #e6e6e6; }
+.slides { position: relative; aspect-ratio: 350 / 240; overflow: hidden; border-radius: 12px; }
+.slides img { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; opacity: 0; transition: opacity .8s ease; }
+.slides img.ativa { opacity: 1; }
+
+.mapa { background: #d9edf5; }
+.rua { stroke: #fff; }
+.avenida { stroke: #8ccfe5; }
+.pino { stroke: var(--azul); stroke-width: 16; fill: #fff; r: 12px; }
+.mapa small { font-size: 9px; }
+
+footer.rodape.painel { margin-bottom: 24px; }
+.rodape-contatos li:nth-child(odd) .ic { color: var(--azul); }
+
+@media (max-width: 900px) { .etapas { gap: 14px; } }
+@media (max-width: 760px) {
+  .painel { padding-inline: 18px; margin-bottom: 16px; border-radius: 18px; }
 }

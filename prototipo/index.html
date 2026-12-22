@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jobim Digital — Agência de publicidade em Santa Maria</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -25,7 +25,7 @@
 <main>
   <section class="hero wrap" id="quem-somos">
     <div>
-      <p class="rotulo ponto">01 / QUEM SOMOS</p>
+      <p class="rotulo marcador-secao laranja">QUEM SOMOS</p>
       <h1>Excelência e estratégia em cada <em>detalhe</em>.</h1>
       <p class="sub">Movemos marcas de Santa Maria com propósito.</p>
       <p class="texto">A Jobim é uma agência de publicidade criada em Santa Maria, fundada em 2021 por Henrique Jobim, publicitário pela UFN. Surgiu de um projeto universitário que virou negócio, com um objetivo claro: fazer marcas crescerem de verdade através da comunicação.</p>
@@ -38,8 +38,8 @@
     </figure>
   </section>
 
-  <section class="servicos wrap" id="servicos">
-    <p class="rotulo">02 / SERVIÇOS</p>
+  <section class="servicos wrap painel cinza" id="servicos">
+    <p class="rotulo marcador-secao azul">SERVIÇOS</p>
     <h2>O que fazemos</h2>
     <p class="intro">Planejamento, anúncios, conteúdo e identidade visual para sua marca.</p>
     <div class="cards">
@@ -80,9 +80,12 @@
       </article>
     </div>
 
+  </section>
+
+  <section class="como wrap painel">
     <div class="processo">
       <div class="processo-cabecalho">
-        <p class="rotulo">COMO TRABALHAMOS</p>
+        <p class="rotulo marcador-secao laranja">COMO TRABALHAMOS</p>
         <h3>Do primeiro papo ao acompanhamento</h3>
         <p class="processo-intro">Veja as etapas de trabalho da Jobim.</p>
       </div>
@@ -95,10 +98,10 @@
     </div>
 
     <div class="faq">
-      <p class="rotulo">DÚVIDAS FREQUENTES</p>
+      <p class="rotulo marcador-secao azul">DÚVIDAS FREQUENTES</p>
       <h3>Perguntas frequentes</h3>
       <div class="faq-lista">
-        <details>
+        <details open>
           <summary>Como começa um projeto?</summary>
           <p>Primeiro conversamos para entender o que a empresa precisa. Depois, definimos o escopo e as etapas do trabalho.</p>
         </details>
@@ -114,26 +117,39 @@
     </div>
   </section>
 
-  <section class="portfolio wrap" id="portfolio">
+  <section class="portfolio wrap painel cinza" id="portfolio">
     <div class="cabecalho">
       <div>
-        <p class="rotulo">03 / PORTFÓLIO</p>
+        <p class="rotulo marcador-secao laranja">PORTFÓLIO E PARCEIROS</p>
         <h2>Projetos em destaque</h2>
+        <p class="intro">Projetos conceituais que mostram como estratégia e criação ganham forma.</p>
       </div>
     </div>
     <div class="projetos">
       <article>
-        <img src="assets/casa-ipe.jpg" alt="Projeto Casa Ipê">
+        <div class="slides">
+          <img src="assets/casa-ipe-1.jpg" alt="Projeto Casa Ipê" class="ativa">
+          <img src="assets/casa-ipe-2.jpg" alt="Projeto Casa Ipê — foto 2">
+          <img src="assets/casa-ipe-3.jpg" alt="Projeto Casa Ipê — foto 3">
+        </div>
         <p class="rotulo">IDENTIDADE VISUAL</p><h3>Casa Ipê</h3>
         <p class="projeto-descricao">Estudo conceitual de identidade visual para a Casa Ipê.</p>
       </article>
       <article>
-        <img src="assets/pulso.jpg" alt="Projeto Pulso em Movimento">
+        <div class="slides">
+          <img src="assets/pulso-1.jpg" alt="Projeto Pulso em Movimento" class="ativa">
+          <img src="assets/pulso-2.jpg" alt="Projeto Pulso em Movimento — foto 2">
+          <img src="assets/pulso-3.jpg" alt="Projeto Pulso em Movimento — foto 3">
+        </div>
         <p class="rotulo">AUDIOVISUAL</p><h3>Pulso em Movimento</h3>
         <p class="projeto-descricao">Conteúdos audiovisuais para as redes do projeto Pulso em Movimento.</p>
       </article>
       <article>
-        <img src="assets/horizonte.jpg" alt="Projeto Horizonte Local">
+        <div class="slides">
+          <img src="assets/horizonte-1.jpg" alt="Projeto Horizonte Local" class="ativa">
+          <img src="assets/horizonte-2.jpg" alt="Projeto Horizonte Local — foto 2">
+          <img src="assets/horizonte-3.jpg" alt="Projeto Horizonte Local — foto 3">
+        </div>
         <p class="rotulo">CAMPANHA DIGITAL</p><h3>Horizonte Local</h3>
         <p class="projeto-descricao">Campanha digital para divulgar iniciativas e serviços da região.</p>
       </article>
@@ -149,9 +165,9 @@
     -->
   </section>
 
-  <section class="contato wrap" id="contato">
+  <section class="contato wrap painel" id="contato">
     <div>
-      <p class="rotulo">04 / CONTATO E LOCALIZAÇÃO</p>
+      <p class="rotulo marcador-secao preto">CONTATO E LOCALIZAÇÃO</p>
       <h2>Vamos conversar?</h2>
       <p class="intro">Conte sobre seu projeto. A gente conversa sobre os próximos passos.</p>
       <a class="btn btn-laranja" href="https://wa.me/5555997273848" target="_blank" rel="noopener">Chamar no WhatsApp</a>
@@ -159,14 +175,15 @@
     <div class="mapa">
       <svg class="ruas" viewBox="0 0 632 386" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
         <path class="rua" d="M0 70 632 20M0 250 632 190M0 340 632 300M110 0 60 386M250 0 330 386M480 0 430 386"/>
-        <path class="avenida" d="M0 150C200 140 400 250 632 270M170 386 560 0"/>
+        <path class="avenida" d="M60 386 590 0"/>
+        <circle class="pino" cx="325" cy="193" r="22"/>
       </svg>
       <p><strong>Santa Maria, RS</strong><small>MAPA ILUSTRATIVO</small></p>
     </div>
   </section>
 </main>
 
-<footer class="rodape wrap">
+<footer class="rodape wrap painel">
   <div class="rodape-conteudo">
     <div class="rodape-marca">
       <a class="logo" href="#quem-somos"><i>J</i>jobim<span>digital</span></a>
@@ -213,6 +230,19 @@
     if (img.complete && !img.naturalWidth) usarPlaceholder();
     else img.addEventListener('error', usarPlaceholder, { once: true });
   });
+
+  // troca as fotos de cada projeto a cada 3 segundos
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('.slides').forEach(caixa => {
+      const fotos = caixa.querySelectorAll('img');
+      let atual = 0;
+      setInterval(() => {
+        fotos[atual].classList.remove('ativa');
+        atual = (atual + 1) % fotos.length;
+        fotos[atual].classList.add('ativa');
+      }, 3000);
+    });
+  }
 
   const topo = document.querySelector('.topo');
   const botao = document.querySelector('.menu-btn');
