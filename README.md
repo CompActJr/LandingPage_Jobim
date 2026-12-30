@@ -2,7 +2,7 @@
 
 Landing page institucional de página única para a Jobim Digital, desenvolvida pela CompAct Jr. a partir do modelo padronizado da empresa.
 
-> **Status:** em planejamento. O desenvolvimento ainda não começou.
+> **Status:** Em desenvolvimento.
 
 
 ## 1. Escopo
@@ -34,7 +34,25 @@ Seguindo o padrão de desenvolvimento da landing page da CompAct Jr.:
 
 ## 3. Guia de Instalação Local
 
-_A preencher quando o projeto for criado._
+**Requisitos:** Git e Node.js 22(`node -v`).
+
+```bash
+git clone https://github.com/CompActJr/LandingPage_Jobim.git
+cd LandingPage_Jobim/site
+npm install
+npm run dev
+```
+
+Abra http://localhost:3000 no navegador. Para parar, use `Ctrl + C`.
+
+Nas próximas vezes
+```bash
+git pull
+npm install
+npm run dev
+```
+
+obs: rodar os comandos dentro da pasta `site`.
 
 ---
 
