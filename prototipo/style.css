@@ -554,3 +554,5 @@ footer.rodape .rodape-base { justify-content: space-between; }
 @media (max-width: 400px) {
   .abertura-centro span { font-size: 13px; }
 }
+
+.sobre .texto { margin-bottom: 0; }
