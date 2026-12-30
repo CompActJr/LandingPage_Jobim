@@ -536,3 +536,4 @@ footer.rodape .rodape-base { justify-content: space-between; }
 .abertura-acoes { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; margin-top: 30px; }
 .abertura-acoes a { padding: 13px 24px; border-radius: 10px; font-size: 15px; font-weight: 600; }
 .abertura-acoes .abertura-principal { background: var(--texto); color: #fff; }
+.abertura { min-height: calc(100vh - 90px); max-height: none; }
