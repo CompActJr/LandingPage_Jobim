@@ -537,3 +537,20 @@ footer.rodape .rodape-base { justify-content: space-between; }
 .abertura-acoes a { padding: 13px 24px; border-radius: 10px; font-size: 15px; font-weight: 600; }
 .abertura-acoes .abertura-principal { background: var(--texto); color: #fff; }
 .abertura { min-height: calc(100vh - 90px); max-height: none; }
+/* Celular e telas em pé: a abertura ocupa só a altura do conteúdo, sem sobra em cima e embaixo */
+@media (max-width: 900px), (orientation: portrait) {
+  /* ocupa a tela toda abaixo do menu; svh considera a barra do navegador do celular */
+  .abertura { min-height: calc(100vh - 100px); min-height: calc(100svh - 100px); max-height: none; padding-block: 24px 48px; }
+}
+@media (max-width: 600px) {
+  .abertura h1 { font-size: clamp(44px, 14vw, 68px); }
+}
+
+/* Celular: foto do Quem somos abaixo do texto */
+@media (max-width: 760px) {
+  .sobre .foto { order: 1; }
+}
+
+@media (max-width: 400px) {
+  .abertura-centro span { font-size: 13px; }
+}
