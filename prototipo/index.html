@@ -23,19 +23,32 @@
 </header>
 
 <main>
-  <section class="hero wrap" id="quem-somos">
-    <div>
-      <p class="rotulo marcador-secao laranja">QUEM SOMOS</p>
-      <h1>Excelência e estratégia em cada <em>detalhe</em>.</h1>
-      <p class="sub">Movemos marcas de Santa Maria com propósito.</p>
-      <p class="texto">A Jobim é uma agência de publicidade criada em Santa Maria, fundada em 2021 por Henrique Jobim, publicitário pela UFN. Surgiu de um projeto universitário que virou negócio, com um objetivo claro: fazer marcas crescerem de verdade através da comunicação.</p>
-      <a class="btn btn-laranja" href="#contato">Vamos conversar</a>
+  <section class="abertura" id="inicio">
+    <div class="abertura-centro">
+      <div>
+        <span>Agência de publicidade em Santa Maria</span>
+        <h1>Ideias que movem <em>marcas.</em></h1>
+        <p>Estratégia e criatividade para a sua empresa crescer.</p>
+      </div>
+      <div class="abertura-acoes">
+        <a class="abertura-principal" href="#contato">Vamos conversar</a>
+        <a href="#portfolio">Ver projetos</a>
+      </div>
     </div>
+  </section>
+
+  <section class="sobre wrap painel" id="quem-somos">
     <figure class="foto">
-      <img src="assets/hero.jpg" alt="Foto principal da Jobim">
+      <img src="assets/equipe.jpg" alt="Equipe da Jobim">
       <span class="tag tag-topo">SANTA MARIA / RS</span>
       <span class="tag tag-base">INDEPENDENTE DESDE 2021</span>
     </figure>
+    <div>
+      <p class="rotulo marcador-secao laranja">QUEM SOMOS</p>
+      <h2>Criatividade local. <em>Olhar que vai além.</em></h2>
+      <p class="texto">A Jobim é uma agência de publicidade criada em Santa Maria, fundada em 2021 por Henrique Jobim, publicitário pela UFN. Surgiu de um projeto universitário que virou negócio, com um objetivo claro: fazer marcas crescerem de verdade através da comunicação.</p>
+      <a class="btn btn-borda" href="#contato">Vamos conversar</a>
+    </div>
   </section>
 
   <section class="servicos wrap painel cinza" id="servicos">
@@ -177,7 +190,7 @@
 <footer class="rodape wrap painel">
   <div class="rodape-conteudo">
     <div class="rodape-marca">
-      <a class="logo" href="#quem-somos"><i>J</i>jobim<span>digital</span></a>
+      <a class="logo" href="#inicio"><i>J</i>jobim<span>digital</span></a>
       <p>Publicidade, conteúdo e design em Santa Maria, RS.</p>
     </div>
     <nav class="rodape-coluna" aria-label="Seções da página">
@@ -246,7 +259,7 @@
   topo.querySelectorAll('nav a, .btn').forEach(a => a.addEventListener('click', () => alternar(false)));
 
   const elementosRevelar = document.querySelectorAll(
-    '.hero > div, .hero .foto, .servicos > .rotulo, .servicos > h2, .servicos > .intro, .servico, .processo-cabecalho, .etapas li, .faq > .rotulo, .faq > h3, .faq details, .portfolio .cabecalho, .projetos article, .contato > div, .rodape-conteudo > *, .rodape-base'
+    '.sobre .foto, .sobre > div, .hero > div, .hero .foto, .servicos > .rotulo, .servicos > h2, .servicos > .intro, .servico, .processo-cabecalho, .etapas li, .faq > .rotulo, .faq > h3, .faq details, .portfolio .cabecalho, .projetos article, .contato > div, .rodape-conteudo > *, .rodape-base'
   );
   if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     elementosRevelar.forEach(elemento => elemento.classList.add('revelar'));
