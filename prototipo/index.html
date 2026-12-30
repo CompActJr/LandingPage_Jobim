@@ -40,7 +40,7 @@
 
   <section class="servicos wrap painel cinza" id="servicos">
     <p class="rotulo marcador-secao azul">SERVIÇOS</p>
-    <h2>O que fazemos</h2>
+      <h2>O que <em>fazemos</em></h2>
     <p class="intro">Planejamento, anúncios, conteúdo e identidade visual para sua marca.</p>
     <div class="cards">
       <article class="servico">
@@ -86,7 +86,7 @@
     <div class="processo">
       <div class="processo-cabecalho">
         <p class="rotulo marcador-secao laranja">COMO TRABALHAMOS</p>
-        <h3>Do primeiro papo ao acompanhamento</h3>
+      <h3>Do primeiro papo ao <em class="azul">acompanhamento</em></h3>
         <p class="processo-intro">Veja as etapas de trabalho da Jobim.</p>
       </div>
       <ol class="etapas">
@@ -99,7 +99,7 @@
 
     <div class="faq">
       <p class="rotulo marcador-secao azul">DÚVIDAS FREQUENTES</p>
-      <h3>Perguntas frequentes</h3>
+      <h3>Perguntas <em>frequentes</em></h3>
       <div class="faq-lista">
         <details open>
           <summary>Como começa um projeto?</summary>
@@ -121,7 +121,7 @@
     <div class="cabecalho">
       <div>
         <p class="rotulo marcador-secao laranja">PORTFÓLIO E PARCEIROS</p>
-        <h2>Projetos em destaque</h2>
+      <h2>Projetos em <em class="azul">destaque</em></h2>
         <p class="intro">Projetos conceituais que mostram como estratégia e criação ganham forma.</p>
       </div>
     </div>
@@ -154,15 +154,6 @@
         <p class="projeto-descricao">Campanha digital para divulgar iniciativas e serviços da região.</p>
       </article>
     </div>
-    <!-- Parceiros ilustrativos ocultos até a confirmação dos parceiros reais.
-    <p class="parceiros-titulo">PARCEIROS ILUSTRATIVOS</p>
-    <ul class="parceiros">
-      <li><i>◎</i>Órbita</li>
-      <li><i>✦</i>nexo.</li>
-      <li><i>◈</i>FAROL</li>
-      <li><i>△</i>Vértice</li>
-    </ul>
-    -->
   </section>
 
   <section class="contato wrap painel" id="contato">
@@ -220,7 +211,6 @@
 </a>
 
 <script>
-  // placeholder enquanto a imagem não existe em assets/
   document.querySelectorAll('img').forEach(img => {
     const usarPlaceholder = () => {
       const nome = img.getAttribute('src');
@@ -231,7 +221,6 @@
     else img.addEventListener('error', usarPlaceholder, { once: true });
   });
 
-  // troca as fotos de cada projeto a cada 3 segundos
   if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     document.querySelectorAll('.slides').forEach(caixa => {
       const fotos = caixa.querySelectorAll('img');
@@ -273,5 +262,24 @@
     elementosRevelar.forEach(elemento => observador.observe(elemento));
   }
 </script>
+
+<!-- PARCEIROS: ocultos por enquanto. Para reativar, apague esta linha e a última do bloco.
+<script>
+const parceiros = ['Parceiro 1', 'Parceiro 2', 'Parceiro 3', 'Parceiro 4', 'Parceiro 5', 'Parceiro 6', 'Parceiro 7'];
+
+const itens = parceiros.map(nome => `<li>${nome}</li>`).join('');
+
+document.querySelector('.projetos').insertAdjacentHTML('afterend', `
+  <h2 class="faixa-titulo">Quem confia no trabalho da <em>Jobim</em></h2>
+  <div class="faixa">
+    <div class="faixa-trilho">
+      <ul>${itens}</ul>
+      <ul aria-hidden="true">${itens}</ul>
+    </div>
+  </div>
+`);
+
+</script>
+-->
 </body>
 </html>
