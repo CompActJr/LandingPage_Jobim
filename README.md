@@ -36,6 +36,12 @@ Seguindo o padrão de desenvolvimento da landing page da CompAct Jr.:
 
 **Requisitos:** Git e Node.js 22(`node -v`).
 
+> **Nota sobre a versão do Node:** Caso sua versão seja diferente da 22, é recomendado usar o **NVM** (Node Version Manager) para alternar facilmente sem quebrar outros projetos:
+> ```bash
+> nvm install 22
+> nvm use 22
+> ```
+
 ```bash
 git clone https://github.com/CompActJr/LandingPage_Jobim.git
 cd LandingPage_Jobim/site
