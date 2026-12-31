@@ -32,7 +32,7 @@ export default function Portfolio() {
       <div className="grid gap-6 md:grid-cols-3">
         {/*para cada projeto da lista, cria um bloco */}
         {projetos.map((projeto) => (
-            //key: identificação unica q o react exige em listas
+          //key: identificação unica q o react exige em listas
           <article key={projeto.nome}>
             <Image
               src={projeto.foto}
