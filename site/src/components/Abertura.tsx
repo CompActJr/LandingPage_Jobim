@@ -1,5 +1,6 @@
 export default function Abertura() {
   return (
+    //id permite que um link "#inicio" role a pagina ate aqui
     <section id="inicio">
       <span>Agência de publicidade em Santa Maria</span>
       <h1>

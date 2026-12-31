@@ -1,26 +1,23 @@
-@import "tailwindcss";
+/*estilos que valem para o site inteiro*/
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/*lita o tailwind*/
+@import 'tailwindcss';
+
+/*cores da marca. viram classes*/
+@theme {
+  --color-texto: #141414;
+  --color-cinza: #52524f;
+  --color-azul: #10aef7;
+  --color-laranja: #f98b25;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/*rolagem suave ao clicar nos links*/
+html {
+  scroll-behavior: smooth;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+/*fundo branco e cor padrao do texto*/
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #fff;
+  color: var(--color-texto);
 }
