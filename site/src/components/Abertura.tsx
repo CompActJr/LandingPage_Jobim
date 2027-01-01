@@ -5,7 +5,7 @@ export default function Abertura() {
       id="inicio"
       className="text-center min-h-screen flex flex-col justify-center gap-6"
     >
-      <span className="text-base font-medium text-cinza">
+      <span className="text-base font-normal text-cinza">
         Agência de publicidade em Santa Maria
       </span>
       <h1 className="text-8xl font-extrabold leading-none tracking-tight">
@@ -15,7 +15,7 @@ export default function Abertura() {
       <p className="text-xl">
         Estratégia e criatividade para a sua empresa crescer.
       </p>
-      <div className="flex justify-center gap-12 font-semibold text-base">
+      <div className="flex justify-center gap-3 font-semibold text-base">
         <a
           href="#contato"
           className="bg-black text-white px-6 py-3 rounded-lg "
